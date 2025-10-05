@@ -1,0 +1,122 @@
+[
+    {
+        "q": "¿Cuál es el gas más común que causa el calentamiento global?",
+        "options": ["Oxígeno", "Dióxido de Carbono (CO2)", "Nitrógeno"],
+        "answer": 1,
+        "explanation": "El Dióxido de Carbono (CO2) es el principal gas de efecto invernadero que atrapa el calor en nuestra atmósfera."
+    },
+    {
+        "q": "¿Qué significa 'reciclar'?",
+        "options": ["Tirar la basura en la calle", "Convertir residuos en nuevos productos", "Quemar la basura"],
+        "answer": 1,
+        "explanation": "Reciclar ayuda a conservar recursos naturales y a reducir la contaminación."
+    },
+    {
+        "q": "De estas opciones, ¿cuál es una fuente de energía renovable?",
+        "options": ["Petróleo", "Carbón", "El viento"],
+        "answer": 2,
+        "explanation": "La energía eólica, generada por el viento, es una fuente de energía limpia y renovable que no contamina."
+    },
+    {
+        "q": "¿Qué significan las '3R' de la ecología?",
+        "options": ["Reducir, Reutilizar, Reciclar", "Rápido, Ruidoso, Raro", "Rojo, Amarillo, Verde"],
+        "answer": 0,
+        "explanation": "Reducir el consumo, Reutilizar las cosas y Reciclar los materiales son los tres pilares para cuidar el planeta."
+    },
+    {
+        "q": "¿Por qué es importante no tirar basura en los ríos y mares?",
+        "options": ["Porque ensucia el agua", "Porque daña a los peces y animales marinos", "Ambas son correctas"],
+        "answer": 2,
+        "explanation": "La basura en el agua no solo la contamina, sino que también puede ser muy peligrosa para la vida acuática."
+    },
+    {
+        "q": "¿Qué podemos hacer para ahorrar agua en casa?",
+        "options": ["Dejar el grifo abierto mientras nos cepillamos los dientes", "Tomar duchas más cortas", "Regar las plantas al mediodía"],
+        "answer": 1,
+        "explanation": "Cerrar el grifo y tomar duchas más cortas son formas excelentes de ahorrar miles de litros de agua al año."
+    },
+    {
+        "q": "¿Cuál de estos animales está en peligro de extinción por la deforestación?",
+        "options": ["El orangután", "La gallina", "El perro"],
+        "answer": 0,
+        "explanation": "Los orangutanes dependen de los árboles para vivir, y la tala de sus hogares en los bosques los pone en grave peligro."
+    },
+    {
+        "q": "¿Para qué sirve la capa de ozono?",
+        "options": ["Para darnos sombra", "Para protegernos de los rayos del sol dañinos (UV)", "Para que vuelen los aviones"],
+        "answer": 1,
+        "explanation": "La capa de ozono es como un escudo invisible que nos protege de la radiación ultravioleta del sol, que puede ser perjudicial."
+    },
+    {
+        "q": "¿Qué es la 'contaminación lumínica'?",
+        "options": ["Luces de colores en una fiesta", "El exceso de luz artificial en la noche", "La luz del sol"],
+        "answer": 1,
+        "explanation": "El exceso de luces en las ciudades puede confundir a los animales nocturnos y nos impide ver las estrellas."
+    },
+    {
+        "q": "¿Por qué son importantes las abejas para el planeta?",
+        "options": ["Porque producen miel", "Porque polinizan las flores y cultivos", "Ambas son correctas"],
+        "answer": 2,
+        "explanation": "Las abejas son cruciales para que muchas plantas, frutas y verduras puedan crecer gracias a la polinización."
+    },
+    {
+        "q": "¿Qué tipo de bolsa es mejor llevar al supermercado?",
+        "options": ["Una bolsa de tela reutilizable", "Muchas bolsas de plástico nuevas", "Bolsas de papel"],
+        "answer": 0,
+        "explanation": "Usar bolsas reutilizables reduce la cantidad de plástico y papel que se consume y desecha."
+    },
+    {
+        "q": "¿Qué es el compostaje?",
+        "options": ["Una competencia de postres", "Un tipo de baile", "Convertir restos de comida en abono para plantas"],
+        "answer": 2,
+        "explanation": "El compostaje es una forma de reciclaje natural que convierte residuos orgánicos en tierra fértil para el jardín."
+    },
+    {
+        "q": "¿Qué contamina el aire de las ciudades?",
+        "options": ["Los árboles", "El humo de los coches y las fábricas", "El canto de los pájaros"],
+        "answer": 1,
+        "explanation": "Los gases que salen de los vehículos e industrias son una de las principales causas de la contaminación del aire."
+    },
+    {
+        "q": "¿Qué le sucede a un glaciar con el calentamiento global?",
+        "options": ["Se hace más grande", "Se derrite", "Cambia de color"],
+        "answer": 1,
+        "explanation": "El aumento de la temperatura global está provocando que los glaciares y los polos se derritan a un ritmo alarmante."
+    },
+    {
+        "q": "¿Cómo podemos reducir nuestra 'huella de carbono'?",
+        "options": ["Usando más el coche", "Dejando todas las luces encendidas", "Caminando o usando la bicicleta"],
+        "answer": 2,
+        "explanation": "Elegir caminar o la bici en lugar del coche es una gran manera de emitir menos gases contaminantes."
+    },
+    {
+        "q": "¿Qué es la deforestación?",
+        "options": ["Plantar más árboles", "La tala excesiva de árboles en un bosque", "Poner adornos en los árboles"],
+        "answer": 1,
+        "explanation": "La deforestación destruye el hogar de muchos animales y reduce la capacidad del planeta para absorber CO2."
+    },
+    {
+        "q": "¿Cuál de estos objetos tarda más tiempo en descomponerse?",
+        "options": ["Una cáscara de plátano", "Una botella de plástico", "Un periódico"],
+        "answer": 1,
+        "explanation": "Una botella de plástico puede tardar cientos de años en descomponerse, contaminando el medio ambiente por mucho tiempo."
+    },
+    {
+        "q": "¿Por qué es bueno tener plantas en casa?",
+        "options": ["Porque purifican el aire", "Porque decoran el espacio", "Ambas son correctas"],
+        "answer": 2,
+        "explanation": "Las plantas no solo embellecen nuestros hogares, sino que también ayudan a limpiar el aire que respiramos."
+    },
+    {
+        "q": "¿Qué es un 'océano de plástico'?",
+        "options": ["Un océano con barcos de juguete", "Una gran acumulación de basura plástica en el mar", "Un nuevo parque temático"],
+        "answer": 1,
+        "explanation": "Son enormes 'islas' de residuos plásticos que flotan en los océanos, representando un grave peligro para la vida marina."
+    },
+    {
+        "q": "¿Qué puedes hacer con las pilas usadas?",
+        "options": ["Tirarlas a la basura normal", "Enterrarlas en el jardín", "Llevarlas a un punto de reciclaje especial"],
+        "answer": 2,
+        "explanation": "Las pilas contienen químicos muy contaminantes y deben ser desechadas en contenedores especiales para su correcto tratamiento."
+    }
+]

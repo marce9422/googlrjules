@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoBot - Juego Educativo de Medio Ambiente</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pantalla de Bienvenida -->
+    <div id="splashScreen" class="splash-screen">
+        <div id="particles-js"></div>
+        <h1 class="splash-title">Bienvenido a EcoBot</h1>
+        <button id="enterGameBtn" class="btn-primary">Empezar a Jugar</button>
+    </div>
+
+    <!-- Contenedor de EcoBot (se mueve entre pantallas) -->
+    <div id="ecobotContainer" class="ecobot-container-splash">
+        <div class="ecobot-face">
+            <div class="ecobot-eyes">
+                <div class="ecobot-eye left"></div>
+                <div class="ecobot-eye right"></div>
+            </div>
+            <div class="ecobot-mouth"></div>
+        </div>
+    </div>
+
+    <!-- Contenido Principal del Juego (Oculto inicialmente) -->
+    <div id="mainContent" class="container" style="display: none;">
+        <header>
+            <h1>🌱🤖 EcoBot - Juego de Medio Ambiente</h1>
+            <p class="subtitle">Aprende sobre ecología mientras compites con amigos</p>
+        </header>
+
+        <!-- Configuración de Voz -->
+        <div class="voice-controls">
+            <label>
+                <input type="checkbox" id="voiceEnabled" checked>
+                🔊 Narración por voz
+            </label>
+            <button id="testVoice" class="btn-secondary">Probar voz</button>
+        </div>
+
+        <!-- Sección de Jugadores -->
+        <section class="card">
+            <h2>👥 Jugadores</h2>
+            <div class="input-group">
+                <input type="text" id="playerName" placeholder="Ingresa tu nombre" maxlength="20">
+                <button id="addPlayerBtn" class="btn-primary">Agregar Jugador</button>
+            </div>
+            <ul id="playersList" class="players-list"></ul>
+        </section>
+
+        <!-- Controles del Juego -->
+        <section class="card">
+            <div class="game-controls">
+                <button id="startGameBtn" class="btn-success" disabled>Comenzar Juego</button>
+                <button id="resetGameBtn" class="btn-warning">Reiniciar Todo</button>
+            </div>
+
+            <!-- Indicador de Progreso -->
+            <div id="progressSection" class="progress-section" style="display: none;">
+                <div class="progress-info">
+                    <span id="progressText">Pregunta 1 de 50</span>
+                    <span id="currentPlayerText">Turno de: -</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección del Juego -->
+        <section id="gameSection" class="card game-section" style="display: none;">
+            <div class="question-header">
+                <span class="player-turn" id="currentPlayerBadge">Turno de: -</span>
+                <span class="points" id="currentPoints">0 pts</span>
+            </div>
+
+            <h2 id="questionText" class="question-text"></h2>
+
+            <div id="options" class="options-grid"></div>
+
+            <div id="feedback" class="feedback" style="display: none;">
+                <h3 id="feedbackTitle"></h3>
+                <p id="feedbackText"></p>
+                <button id="nextQuestionBtn" class="btn-primary">Siguiente Pregunta</button>
+            </div>
+        </section>
+
+        <!-- Ranking -->
+        <section class="card">
+            <h2>🏆 Ranking</h2>
+            <ol id="rankingList" class="ranking-list"></ol>
+        </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
